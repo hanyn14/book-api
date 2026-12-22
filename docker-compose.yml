@@ -1,0 +1,6 @@
+services:
+  book-api:
+    build: .
+    container_name: book-api
+    ports:
+      - "8080:8080"
